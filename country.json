@@ -1,0 +1,646 @@
+{
+  "name": "Uzbekistan",
+  "slug": "uzbekistan",
+  "iso2": "UZ",
+  "accent": "#1EB53A",
+  "capital": "Tashkent",
+  "officialName": "Republic of Uzbekistan",
+  "tagline": "Tashkent cabinet under President Mirziyoyev",
+  "population": "≈37 million",
+  "departmentsOnline": 10,
+  "languages": [
+    "Uzbek"
+  ],
+  "heroVariant": "classic",
+  "valueProps": [
+    "Follows the Tashkent cabinet under President Mirziyoyev and Prime Minister Aripov",
+    "Includes Karakalpakstan as its own republic inside the state",
+    "Names OneID and the education ministries"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "higher",
+    "finance",
+    "foreign",
+    "internal"
+  ],
+  "nationalFocus": "OneID, the health ministry's insurance and clinics, and school certificates.",
+  "geo": {
+    "levels": [
+      "Region",
+      "District",
+      "City or town"
+    ],
+    "regions": [
+      {
+        "name": "Tashkent city",
+        "districts": [
+          {
+            "name": "Tashkent",
+            "areas": [
+              "Yunusabad",
+              "Chilanzar"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tashkent Region",
+        "districts": [
+          {
+            "name": "Chirchiq",
+            "areas": [
+              "Chirchiq"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Samarkand Region",
+        "districts": [
+          {
+            "name": "Samarkand",
+            "areas": [
+              "Samarkand"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bukhara Region",
+        "districts": [
+          {
+            "name": "Bukhara",
+            "areas": [
+              "Bukhara"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Fergana Region",
+        "districts": [
+          {
+            "name": "Fergana",
+            "areas": [
+              "Fergana"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Andijan Region",
+        "districts": [
+          {
+            "name": "Andijan",
+            "areas": [
+              "Andijan"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Namangan Region",
+        "districts": [
+          {
+            "name": "Namangan",
+            "areas": [
+              "Namangan"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Khorezm Region",
+        "districts": [
+          {
+            "name": "Urgench",
+            "areas": [
+              "Urgench"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Republic of Karakalpakstan",
+        "districts": [
+          {
+            "name": "Nukus",
+            "areas": [
+              "Nukus"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Navoi Region",
+        "districts": [
+          {
+            "name": "Navoi",
+            "areas": [
+              "Navoi"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Presidential republic. The president is head of state and holds executive power. The prime minister heads the Cabinet of Ministers under the president.",
+  "executive": "Checked 2 December 2026: Shavkat Mirziyoyev is president. Abdulla Aripov has been prime minister since 2016 and remains head of the Cabinet of Ministers in Tashkent.",
+  "repoDescription": "Citizen desk for Uzbekistan following the Tashkent cabinet under President Shavkat Mirziyoyev and Prime Minister Abdulla Aripov, including health and education. By Imran Ahmed (imrandev.bd).",
+  "sources": [
+    "https://gov.uz/",
+    "https://ssv.uz/"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health",
+      "icon": "HeartPulse",
+      "description": "The health ministry runs hospitals, the state medical insurance and public-health programmes.",
+      "services": [
+        {
+          "name": "Medical insurance policy",
+          "description": "Medical insurance policy is handled by Ministry of Health for a resident of Uzbekistan."
+        },
+        {
+          "name": "Hospital referral",
+          "description": "Hospital referral is handled by Ministry of Health for a resident of Uzbekistan."
+        },
+        {
+          "name": "Public-health notice",
+          "description": "Public-health notice is handled by Ministry of Health for a resident of Uzbekistan."
+        }
+      ],
+      "commonIssues": [
+        "Medical insurance policy does not show the applicant in Uzbekistan",
+        "Hospital referral was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Health record"
+      ],
+      "documentTips": [
+        "Start Medical insurance policy only after the identity document matches the spelling held by Ministry of Health.",
+        "Keep the receipt for Hospital referral; local counters in Uzbekistan ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Medical insurance policy",
+          "steps": [
+            {
+              "title": "Confirm Medical insurance policy",
+              "body": "Check that Ministry of Health is the body that accepts Medical insurance policy for a resident of Uzbekistan, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Medical insurance policy. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Medical insurance policy and save the reference number. Use it if you later ask about Public-health notice."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Preschool and School Education",
+      "icon": "GraduationCap",
+      "description": "Preschool and school education cover kindergartens, schools and the school certificate. Higher education is a separate ministry.",
+      "services": [
+        {
+          "name": "School certificate",
+          "description": "School certificate is handled by Ministry of Preschool and School Education for a resident of Uzbekistan."
+        },
+        {
+          "name": "Kindergarten place",
+          "description": "Kindergarten place is handled by Ministry of Preschool and School Education for a resident of Uzbekistan."
+        },
+        {
+          "name": "School transfer file",
+          "description": "School transfer file is handled by Ministry of Preschool and School Education for a resident of Uzbekistan."
+        }
+      ],
+      "commonIssues": [
+        "School certificate does not show the applicant in Uzbekistan",
+        "Kindergarten place was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Preschool and School Education record"
+      ],
+      "documentTips": [
+        "Start School certificate only after the identity document matches the spelling held by Ministry of Preschool and School Education.",
+        "Keep the receipt for Kindergarten place; local counters in Uzbekistan ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File School certificate",
+          "steps": [
+            {
+              "title": "Confirm School certificate",
+              "body": "Check that Ministry of Preschool and School Education is the body that accepts School certificate for a resident of Uzbekistan, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for School certificate. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit School certificate and save the reference number. Use it if you later ask about School transfer file."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "higher",
+      "name": "Ministry of Higher Education, Science and Innovation",
+      "icon": "University",
+      "description": "Higher education, science and innovation cover universities and research. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "University admission",
+          "description": "University admission is handled by Ministry of Higher Education, Science and Innovation for a resident of Uzbekistan."
+        },
+        {
+          "name": "Diploma recognition",
+          "description": "Diploma recognition is handled by Ministry of Higher Education, Science and Innovation for a resident of Uzbekistan."
+        },
+        {
+          "name": "Research call",
+          "description": "Research call is handled by Ministry of Higher Education, Science and Innovation for a resident of Uzbekistan."
+        }
+      ],
+      "commonIssues": [
+        "University admission does not show the applicant in Uzbekistan",
+        "Diploma recognition was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Higher Education, Science and Innovation record"
+      ],
+      "documentTips": [
+        "Start University admission only after the identity document matches the spelling held by Ministry of Higher Education, Science and Innovation.",
+        "Keep the receipt for Diploma recognition; local counters in Uzbekistan ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File University admission",
+          "steps": [
+            {
+              "title": "Confirm University admission",
+              "body": "Check that Ministry of Higher Education, Science and Innovation is the body that accepts University admission for a resident of Uzbekistan, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for University admission. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit University admission and save the reference number. Use it if you later ask about Research call."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Economy and Finance",
+      "icon": "Banknote",
+      "description": "Economy and finance cover the budget, tax and customs. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Tax registration",
+          "description": "Tax registration is handled by Ministry of Economy and Finance for a resident of Uzbekistan."
+        },
+        {
+          "name": "Customs declaration",
+          "description": "Customs declaration is handled by Ministry of Economy and Finance for a resident of Uzbekistan."
+        },
+        {
+          "name": "Treasury payment",
+          "description": "Treasury payment is handled by Ministry of Economy and Finance for a resident of Uzbekistan."
+        }
+      ],
+      "commonIssues": [
+        "Tax registration does not show the applicant in Uzbekistan",
+        "Customs declaration was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Economy and Finance record"
+      ],
+      "documentTips": [
+        "Start Tax registration only after the identity document matches the spelling held by Ministry of Economy and Finance.",
+        "Keep the receipt for Customs declaration; local counters in Uzbekistan ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Tax registration",
+          "steps": [
+            {
+              "title": "Confirm Tax registration",
+              "body": "Check that Ministry of Economy and Finance is the body that accepts Tax registration for a resident of Uzbekistan, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Tax registration. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Tax registration and save the reference number. Use it if you later ask about Treasury payment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "foreign",
+      "name": "Ministry of Foreign Affairs",
+      "icon": "Globe",
+      "description": "Foreign affairs runs missions and consular help. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Consular assistance",
+          "description": "Consular assistance is handled by Ministry of Foreign Affairs for a resident of Uzbekistan."
+        },
+        {
+          "name": "Document legalisation",
+          "description": "Document legalisation is handled by Ministry of Foreign Affairs for a resident of Uzbekistan."
+        },
+        {
+          "name": "Mission appointment",
+          "description": "Mission appointment is handled by Ministry of Foreign Affairs for a resident of Uzbekistan."
+        }
+      ],
+      "commonIssues": [
+        "Consular assistance does not show the applicant in Uzbekistan",
+        "Document legalisation was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Foreign Affairs record"
+      ],
+      "documentTips": [
+        "Start Consular assistance only after the identity document matches the spelling held by Ministry of Foreign Affairs.",
+        "Keep the receipt for Document legalisation; local counters in Uzbekistan ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Consular assistance",
+          "steps": [
+            {
+              "title": "Confirm Consular assistance",
+              "body": "Check that Ministry of Foreign Affairs is the body that accepts Consular assistance for a resident of Uzbekistan, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Consular assistance. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Consular assistance and save the reference number. Use it if you later ask about Mission appointment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "internal",
+      "name": "Ministry of Internal Affairs",
+      "icon": "Shield",
+      "description": "Internal affairs covers the police, the ID card and internal migration registration.",
+      "services": [
+        {
+          "name": "ID card",
+          "description": "ID card is handled by Ministry of Internal Affairs for a resident of Uzbekistan."
+        },
+        {
+          "name": "Address registration",
+          "description": "Address registration is handled by Ministry of Internal Affairs for a resident of Uzbekistan."
+        },
+        {
+          "name": "Police report",
+          "description": "Police report is handled by Ministry of Internal Affairs for a resident of Uzbekistan."
+        }
+      ],
+      "commonIssues": [
+        "ID card does not show the applicant in Uzbekistan",
+        "Address registration was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Internal Affairs record"
+      ],
+      "documentTips": [
+        "Start ID card only after the identity document matches the spelling held by Ministry of Internal Affairs.",
+        "Keep the receipt for Address registration; local counters in Uzbekistan ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File ID card",
+          "steps": [
+            {
+              "title": "Confirm ID card",
+              "body": "Check that Ministry of Internal Affairs is the body that accepts ID card for a resident of Uzbekistan, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for ID card. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit ID card and save the reference number. Use it if you later ask about Police report."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "justice",
+      "name": "Ministry of Justice",
+      "icon": "Scale",
+      "description": "Justice covers notaries, civil registration and legal entities. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Notary act",
+          "description": "Notary act is handled by Ministry of Justice for a resident of Uzbekistan."
+        },
+        {
+          "name": "Civil registration extract",
+          "description": "Civil registration extract is handled by Ministry of Justice for a resident of Uzbekistan."
+        },
+        {
+          "name": "Legal entity registration",
+          "description": "Legal entity registration is handled by Ministry of Justice for a resident of Uzbekistan."
+        }
+      ],
+      "commonIssues": [
+        "Notary act does not show the applicant in Uzbekistan",
+        "Civil registration extract was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Justice record"
+      ],
+      "documentTips": [
+        "Start Notary act only after the identity document matches the spelling held by Ministry of Justice.",
+        "Keep the receipt for Civil registration extract; local counters in Uzbekistan ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Notary act",
+          "steps": [
+            {
+              "title": "Confirm Notary act",
+              "body": "Check that Ministry of Justice is the body that accepts Notary act for a resident of Uzbekistan, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Notary act. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Notary act and save the reference number. Use it if you later ask about Legal entity registration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Ministry of Agriculture",
+      "icon": "Wheat",
+      "description": "Agriculture covers farms, cotton and wheat programmes and animal health. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Farm register",
+          "description": "Farm register is handled by Ministry of Agriculture for a resident of Uzbekistan."
+        },
+        {
+          "name": "Crop programme",
+          "description": "Crop programme is handled by Ministry of Agriculture for a resident of Uzbekistan."
+        },
+        {
+          "name": "Animal-health certificate",
+          "description": "Animal-health certificate is handled by Ministry of Agriculture for a resident of Uzbekistan."
+        }
+      ],
+      "commonIssues": [
+        "Farm register does not show the applicant in Uzbekistan",
+        "Crop programme was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Agriculture record"
+      ],
+      "documentTips": [
+        "Start Farm register only after the identity document matches the spelling held by Ministry of Agriculture.",
+        "Keep the receipt for Crop programme; local counters in Uzbekistan ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Farm register",
+          "steps": [
+            {
+              "title": "Confirm Farm register",
+              "body": "Check that Ministry of Agriculture is the body that accepts Farm register for a resident of Uzbekistan, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Farm register. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Farm register and save the reference number. Use it if you later ask about Animal-health certificate."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "energy",
+      "name": "Ministry of Energy",
+      "icon": "Zap",
+      "description": "Energy covers electricity and gas. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Electricity connection",
+          "description": "Electricity connection is handled by Ministry of Energy for a resident of Uzbekistan."
+        },
+        {
+          "name": "Gas connection",
+          "description": "Gas connection is handled by Ministry of Energy for a resident of Uzbekistan."
+        },
+        {
+          "name": "Outage notice",
+          "description": "Outage notice is handled by Ministry of Energy for a resident of Uzbekistan."
+        }
+      ],
+      "commonIssues": [
+        "Electricity connection does not show the applicant in Uzbekistan",
+        "Gas connection was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Energy record"
+      ],
+      "documentTips": [
+        "Start Electricity connection only after the identity document matches the spelling held by Ministry of Energy.",
+        "Keep the receipt for Gas connection; local counters in Uzbekistan ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Electricity connection",
+          "steps": [
+            {
+              "title": "Confirm Electricity connection",
+              "body": "Check that Ministry of Energy is the body that accepts Electricity connection for a resident of Uzbekistan, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Electricity connection. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Electricity connection and save the reference number. Use it if you later ask about Outage notice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "digital",
+      "name": "Ministry of Digital Technologies",
+      "icon": "Radio",
+      "description": "Digital technologies run OneID and the e-government services other ministries use.",
+      "services": [
+        {
+          "name": "OneID",
+          "description": "OneID is handled by Ministry of Digital Technologies for a resident of Uzbekistan."
+        },
+        {
+          "name": "E-government filing",
+          "description": "E-government filing is handled by Ministry of Digital Technologies for a resident of Uzbekistan."
+        },
+        {
+          "name": "Digital signature",
+          "description": "Digital signature is handled by Ministry of Digital Technologies for a resident of Uzbekistan."
+        }
+      ],
+      "commonIssues": [
+        "OneID does not show the applicant in Uzbekistan",
+        "E-government filing was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Digital Technologies record"
+      ],
+      "documentTips": [
+        "Start OneID only after the identity document matches the spelling held by Ministry of Digital Technologies.",
+        "Keep the receipt for E-government filing; local counters in Uzbekistan ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File OneID",
+          "steps": [
+            {
+              "title": "Confirm OneID",
+              "body": "Check that Ministry of Digital Technologies is the body that accepts OneID for a resident of Uzbekistan, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for OneID. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit OneID and save the reference number. Use it if you later ask about Digital signature."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
